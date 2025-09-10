@@ -90,7 +90,7 @@ src/
 
 ### Prerequisites
 - Node.js 16+ 
-- Yarn package manager
+- node package manager
 
 ### Installation
 ```bash
@@ -204,13 +204,6 @@ This project was built as part of a frontend internship assignment. The focus wa
 - Accessibility-first development
 - Performance optimization
 - Clean, maintainable code architecture
-
-## 🏗️ Backend (Optional)
-
-The project includes a FastAPI backend template at `/app/backend/` for future enhancements:
-- MongoDB integration ready
-- CORS configured
-- Docker-based development
 
 ## 📄 License
 
